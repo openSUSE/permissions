@@ -313,3 +313,6 @@
 :package: cacti-spine # bsc#1273300
 /usr/bin/spine                                          root:root 0755
  +capabilities cap_net_raw=ep
+
+:package: hawk-apiserver # bsc#1297072
+/usr/libexec/hawk-apiserver_chkpwd                      root:haclient 4750
